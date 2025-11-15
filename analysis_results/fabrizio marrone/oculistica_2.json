@@ -1,0 +1,38 @@
+{
+  "file": "oculistica_2.pdf",
+  "path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\oculistica_2.pdf",
+  "analysis_timestamp": "2025-11-14T00:03:15",
+  "documento": {
+    "tipologia": "referto_diagnostica",
+    "specialita": "oftalmologia",
+    "data_documento": "2024-09-12"
+  },
+  "paziente": {
+    "nome": "P.L.",
+    "codice_fiscale": "",
+    "data_nascita": ""
+  },
+  "categoria": "altro",
+  "riassunto": "Il paziente è stato sottoposto a un esame del fundus oculi che ha evidenziato una retina integra e papilla normale. Si riscontra una lieve secchezza oculare. Nessuna evidenza di retinopatia.",
+  "diagnosi_principali": [
+    "Lieve secchezza oculare"
+  ],
+  "farmaci_prescritti": [
+    "Collirio lubrificante - posologia non specificata"
+  ],
+  "terapie": [
+    "Collirio lubrificante"
+  ],
+  "esami_laboratorio": [],
+  "esami_diagnostica": [
+    "Fundus oculi: Retina integra, papilla normale"
+  ],
+  "anamnesi": [],
+  "date_rilevanti": [
+    "2024-09-12 - Esame fundus oculi"
+  ],
+  "medico_ente": "Dr. C. Zanni",
+  "note_rilevanti": [
+    "Analisi eseguita direttamente con modello Vision."
+  ]
+}

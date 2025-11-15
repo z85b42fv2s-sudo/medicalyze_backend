@@ -1,0 +1,145 @@
+Profilo paziente: Regione Abruzzo
+Codice fiscale: MRRFRZ94E26E435F
+Email: fabriziomarrone@hotmail.it
+Data di nascita: 1994-05-26
+Ultimo aggiornamento: 2025-11-14T01:12:52
+
+Anamnesi:
+  - Nessuna informazione
+
+Terapie:
+  - KPA - Ebastina 10mg - Uso orale
+  - Voltfast - 50mg - 30 compresse
+  - Collirio lubrificante
+
+Esami di laboratorio:
+  - Nessuna informazione
+
+Esami diagnostica per immagini:
+  - Spirometria: FEV1 72%, FVC 86%, FEV1/FVC 65%
+  - Fundus oculi: Retina integra, papilla normale
+
+Documenti per specialità:
+- Allergologia:
+    * 1300A4164621210_PREFARM--1-_2.pdf (2025-02-24)
+      Riassunto: Prescrizione medica per un farmaco antiallergico. Il paziente non è esente da pagamento. La prescrizione include un farmaco per l'uso orale.
+    * 1300A4163233474_PRESPEC--1-_2.pdf (2025-02-04)
+    * 1300A4176078745_PREFARM--1-_2.pdf (2025-08-21)
+      Riassunto: Prescrizione medica per un trattamento con Ebastina a scopo terapeutico. La ricetta elettronica è stata emessa il 21 agosto 2025 ed è destinata a un paziente non esente con codice fiscale MRRFRZ94E26E435F.
+    * 142250471--2-.pdf (2025-01-30)
+    * 143456515--1-_2.pdf (2025-02-05)
+    * 142309804--1-_1.pdf (2025-01-30)
+- Anestesia E Rianimazione:
+    * Nessun documento
+- Angiologia:
+    * Nessun documento
+- Cardiologia:
+    * Nessun documento
+- Chirurgia Generale:
+    * Nessun documento
+- Chirurgia Vascolare:
+    * Nessun documento
+- Dermatologia:
+    * Nessun documento
+- Endocrinologia:
+    * Nessun documento
+- Ematologia:
+    * 142250471--1-.pdf (2025-01-23)
+- Gastroenterologia:
+    * Nessun documento
+- Geriatria:
+    * Nessun documento
+- Ginecologia:
+    * Nessun documento
+- Infettivologia:
+    * Nessun documento
+- Medicina Generale:
+    * Nessun documento
+- Medicina Interna:
+    * Nessun documento
+- Nefrologia:
+    * Nessun documento
+- Neurologia:
+    * Nessun documento
+- Nutrizione Clinica:
+    * Nessun documento
+- Oftalmologia:
+    * oculistica_2.pdf (2024-09-12)
+      Riassunto: Il paziente è stato sottoposto a un esame del fundus oculi che ha evidenziato una retina integra e papilla normale. Si riscontra una lieve secchezza oculare. Nessuna evidenza di retinopatia.
+- Oncologia:
+    * Nessun documento
+- Ortopedia:
+    * Nessun documento
+- Otorinolaringoiatria:
+    * Nessun documento
+- Pediatria:
+    * Nessun documento
+- Pneumologia:
+    * pneumologia_1.pdf (2024-08-28)
+      Riassunto: Il paziente ha effettuato una spirometria che mostra FEV1 al 72%, FVC all'86% e FEV1/FVC al 65%. La diagnosi è BPCO lieve secondo i criteri GOLD I.
+- Psichiatria:
+    * Nessun documento
+- Radiologia:
+    * Nessun documento
+- Reumatologia:
+    * Nessun documento
+- Urologia:
+    * Nessun documento
+- Altro:
+    * Nessun documento
+
+Elenco documenti:
+* 1300A4164621210_PREFARM--1-_2.pdf
+  Tipologia: prescrizione_medica
+  Specialità: allergologia
+  Data: 2025-02-24
+  Riassunto: Prescrizione medica per un farmaco antiallergico. Il paziente non è esente da pagamento. La prescrizione include un farmaco per l'uso orale.
+
+* 1300A4163233474_PRESPEC--1-_2.pdf
+  Tipologia: -
+  Specialità: allergologia
+  Data: 2025-02-04
+
+* 1300A4176078745_PREFARM--1-_2.pdf
+  Tipologia: prescrizione_medica
+  Specialità: allergologia
+  Data: 2025-08-21
+  Riassunto: Prescrizione medica per un trattamento con Ebastina a scopo terapeutico. La ricetta elettronica è stata emessa il 21 agosto 2025 ed è destinata a un paziente non esente con codice fiscale MRRFRZ94E26E435F.
+
+* 1300A4165627827_PREFARM--1-_2.pdf
+  Tipologia: prescrizione_medica
+  Specialità: medicina_generale
+  Data: 2025-03-10
+  Riassunto: Il documento è una prescrizione medica elettronica per il paziente Marrone Fabrizio. È stato prescritto il farmaco Diclofenac 50mg, con priorità standard. Non sono presenti esenzioni. Il medico prescrittore è Maria Costanza Pugliese.
+
+* 142250471--1-.pdf
+  Tipologia: altro
+  Specialità: ematologia
+  Data: 2025-01-23
+
+* 142250471--2-.pdf
+  Tipologia: altro
+  Specialità: allergologia
+  Data: 2025-01-30
+
+* 143456515--1-_2.pdf
+  Tipologia: altro
+  Specialità: allergologia
+  Data: 2025-02-05
+
+* 142309804--1-_1.pdf
+  Tipologia: altro
+  Specialità: allergologia
+  Data: 2025-01-30
+
+* pneumologia_1.pdf
+  Tipologia: referto_diagnostica
+  Specialità: pneumologia
+  Data: 2024-08-28
+  Riassunto: Il paziente ha effettuato una spirometria che mostra FEV1 al 72%, FVC all'86% e FEV1/FVC al 65%. La diagnosi è BPCO lieve secondo i criteri GOLD I.
+
+* oculistica_2.pdf
+  Tipologia: referto_diagnostica
+  Specialità: oftalmologia
+  Data: 2024-09-12
+  Riassunto: Il paziente è stato sottoposto a un esame del fundus oculi che ha evidenziato una retina integra e papilla normale. Si riscontra una lieve secchezza oculare. Nessuna evidenza di retinopatia.

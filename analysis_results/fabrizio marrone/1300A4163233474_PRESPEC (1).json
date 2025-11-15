@@ -1,0 +1,35 @@
+{
+  "file": "1300A4163233474_PRESPEC (1).pdf",
+  "path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\1300A4163233474_PRESPEC (1).pdf",
+  "analysis_timestamp": "2025-11-13T21:49:57",
+  "documento": {
+    "tipologia": "prescrizione_medica",
+    "specialita": "allergologia",
+    "data_documento": "2025-02-04"
+  },
+  "paziente": {
+    "nome": "Marrone Fabrizio",
+    "codice_fiscale": "MRRFRZ94E26E435F",
+    "data_nascita": ""
+  },
+  "categoria": "allergologia",
+  "riassunto": "Il documento è una prescrizione medica per un paziente di nome Marrone Fabrizio, avente allergia alimentare. Sono prescritti due esami di laboratorio: esame delle IgE specifiche e un prelievo di sangue venoso.",
+  "diagnosi_principali": [
+    "Allergia alimentare"
+  ],
+  "farmaci_prescritti": [],
+  "terapie": [],
+  "esami_laboratorio": [
+    "IGE specifiche - RAST (12 allergeni): 1",
+    "Prelievo di sangue venoso: 1"
+  ],
+  "esami_diagnostica": [],
+  "anamnesi": [],
+  "date_rilevanti": [
+    "2025-02-04 - Data della prescrizione"
+  ],
+  "medico_ente": "Cavallucci Enrico",
+  "note_rilevanti": [
+    "Analisi eseguita direttamente con modello Vision."
+  ]
+}

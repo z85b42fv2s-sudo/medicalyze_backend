@@ -1,0 +1,30 @@
+{
+  "file": "142250471--2-.pdf",
+  "path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\142250471--2-.pdf",
+  "analysis_timestamp": "2025-11-14T01:12:43",
+  "documento": {
+    "tipologia": "altro",
+    "specialita": "allergologia",
+    "data_documento": "2025-01-30"
+  },
+  "paziente": {
+    "nome": "Regione Abruzzo",
+    "codice_fiscale": "",
+    "data_nascita": "1994-05-26"
+  },
+  "categoria": "allergologia",
+  "riassunto": "",
+  "diagnosi_principali": [],
+  "farmaci_prescritti": [],
+  "terapie": [],
+  "esami_laboratorio": [],
+  "esami_diagnostica": [],
+  "anamnesi": [],
+  "date_rilevanti": [
+    "2025-01-30 - data documento"
+  ],
+  "medico_ente": "",
+  "note_rilevanti": [
+    "Testo estratto dal PDF tramite OCR abilitato."
+  ]
+}

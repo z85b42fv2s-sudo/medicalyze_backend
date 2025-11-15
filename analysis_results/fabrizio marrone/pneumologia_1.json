@@ -1,0 +1,34 @@
+{
+  "file": "pneumologia_1.pdf",
+  "path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\pneumologia_1.pdf",
+  "analysis_timestamp": "2025-11-14T00:03:14",
+  "documento": {
+    "tipologia": "referto_diagnostica",
+    "specialita": "pneumologia",
+    "data_documento": "2024-08-28"
+  },
+  "paziente": {
+    "nome": "S.G.",
+    "codice_fiscale": "",
+    "data_nascita": ""
+  },
+  "categoria": "pneumologia",
+  "riassunto": "Il paziente ha effettuato una spirometria che mostra FEV1 al 72%, FVC all'86% e FEV1/FVC al 65%. La diagnosi è BPCO lieve secondo i criteri GOLD I.",
+  "diagnosi_principali": [
+    "BPCO lieve (GOLD I)"
+  ],
+  "farmaci_prescritti": [],
+  "terapie": [],
+  "esami_laboratorio": [],
+  "esami_diagnostica": [
+    "Spirometria: FEV1 72%, FVC 86%, FEV1/FVC 65%"
+  ],
+  "anamnesi": [],
+  "date_rilevanti": [
+    "2024-08-28 - Spirometria eseguita"
+  ],
+  "medico_ente": "Dr. M. Gatti",
+  "note_rilevanti": [
+    "Analisi eseguita direttamente con modello Vision."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "file": "1300A4164621210_PREFARM (1).pdf",
+  "path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\1300A4164621210_PREFARM (1).pdf",
+  "analysis_timestamp": "2025-11-13T21:50:22",
+  "documento": {
+    "tipologia": "prescrizione_medica",
+    "specialita": "altro",
+    "data_documento": "2025-02-24"
+  },
+  "paziente": {
+    "nome": "MARRONE FABRIZIO",
+    "codice_fiscale": "MRRFRZ94E26E435F",
+    "data_nascita": ""
+  },
+  "categoria": "altro",
+  "riassunto": "La prescrizione medica riguarda l'ebastina 10mg per uso orale. Viene specificato un unico confezionamento di 30 dosi. La prescrizione è stata emessa dal dottor Pugliese Maria Costanza.",
+  "diagnosi_principali": [],
+  "farmaci_prescritti": [
+    "KPA - EBASTINA 10MG - 30 UNITA' USO ORALE"
+  ],
+  "terapie": [],
+  "esami_laboratorio": [],
+  "esami_diagnostica": [],
+  "anamnesi": [],
+  "date_rilevanti": [
+    "2025-02-24 - Data di emissione della prescrizione"
+  ],
+  "medico_ente": "PUGLIESE MARIA COSTANZA",
+  "note_rilevanti": [
+    "Analisi eseguita direttamente con modello Vision."
+  ]
+}

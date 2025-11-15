@@ -1,0 +1,32 @@
+{
+  "file": "1300A4176078745_PREFARM (1).pdf",
+  "path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\1300A4176078745_PREFARM (1).pdf",
+  "analysis_timestamp": "2025-11-13T21:50:34",
+  "documento": {
+    "tipologia": "prescrizione_medica",
+    "specialita": "allergologia",
+    "data_documento": "2025-08-21"
+  },
+  "paziente": {
+    "nome": "Marrone Fabrizio",
+    "codice_fiscale": "MRRFRZ94E26E435F",
+    "data_nascita": ""
+  },
+  "categoria": "allergologia",
+  "riassunto": "La ricetta elettronica è emessa per il paziente Marrone Fabrizio, con prescrizione di Ebastina 10mg.",
+  "diagnosi_principali": [],
+  "farmaci_prescritti": [
+    "Ebastina - 10mg - Uso orale"
+  ],
+  "terapie": [],
+  "esami_laboratorio": [],
+  "esami_diagnostica": [],
+  "anamnesi": [],
+  "date_rilevanti": [
+    "2025-08-21 - Data della prescrizione"
+  ],
+  "medico_ente": "Pugliese Maria Costanza",
+  "note_rilevanti": [
+    "Analisi eseguita direttamente con modello Vision."
+  ]
+}

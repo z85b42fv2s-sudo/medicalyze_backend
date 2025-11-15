@@ -1,0 +1,34 @@
+{
+  "file": "1300A4165627827_PREFARM--1-_2.pdf",
+  "path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\1300A4165627827_PREFARM--1-_2.pdf",
+  "analysis_timestamp": "2025-11-14T00:01:38",
+  "documento": {
+    "tipologia": "prescrizione_medica",
+    "specialita": "medicina_generale",
+    "data_documento": "2025-03-10"
+  },
+  "paziente": {
+    "nome": "Marrone Fabrizio",
+    "codice_fiscale": "MRRFRZ94E26E435F",
+    "data_nascita": "1994-05-26"
+  },
+  "categoria": "altro",
+  "riassunto": "Il documento è una prescrizione medica elettronica per il paziente Marrone Fabrizio. È stato prescritto il farmaco Diclofenac 50mg, con priorità standard. Non sono presenti esenzioni. Il medico prescrittore è Maria Costanza Pugliese.",
+  "diagnosi_principali": [],
+  "farmaci_prescritti": [
+    "Diclofenac - 50mg - 30 unità uso orale"
+  ],
+  "terapie": [
+    "Voltfast - 50mg - 30 compresse"
+  ],
+  "esami_laboratorio": [],
+  "esami_diagnostica": [],
+  "anamnesi": [],
+  "date_rilevanti": [
+    "2025-03-10 - Data della prescrizione"
+  ],
+  "medico_ente": "Pugliese Maria Costanza",
+  "note_rilevanti": [
+    "Analisi eseguita direttamente con modello Vision."
+  ]
+}

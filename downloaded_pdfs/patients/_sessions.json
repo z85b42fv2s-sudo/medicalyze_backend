@@ -1,0 +1,324 @@
+{
+  "f7d53af9c755e04810424e3f775aad5eea864549c4fa32af": {
+    "token": "f7d53af9c755e04810424e3f775aad5eea864549c4fa32af",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T07:33:28",
+    "last_seen": "2025-11-13T07:33:28",
+    "expires_at": "2025-11-14T07:33:28"
+  },
+  "f91dc89214571ebf9c81163c7219d70541cf874fff8ee17f": {
+    "token": "f91dc89214571ebf9c81163c7219d70541cf874fff8ee17f",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T07:35:54",
+    "last_seen": "2025-11-13T07:35:54",
+    "expires_at": "2025-11-14T07:35:54"
+  },
+  "46f3d71fcc4227a5659d8bc27f31d9fa47d8beb23b9b752c": {
+    "token": "46f3d71fcc4227a5659d8bc27f31d9fa47d8beb23b9b752c",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T07:37:03",
+    "last_seen": "2025-11-13T07:37:03",
+    "expires_at": "2025-11-14T07:37:03"
+  },
+  "d7866fa4666d83962b44ac0cb90b09e7c5628ce0533deb29": {
+    "token": "d7866fa4666d83962b44ac0cb90b09e7c5628ce0533deb29",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T07:47:59",
+    "last_seen": "2025-11-13T07:47:59",
+    "expires_at": "2025-11-14T07:47:59"
+  },
+  "d9cba94ee3a21dc4d8599067cc6fc8fe8b0f0acd7eb2ba04": {
+    "token": "d9cba94ee3a21dc4d8599067cc6fc8fe8b0f0acd7eb2ba04",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T07:52:25",
+    "last_seen": "2025-11-13T08:14:28",
+    "expires_at": "2025-11-14T07:52:25"
+  },
+  "78d3f9e8356540ac0da1bbcb95062865e152982306c58ed7": {
+    "token": "78d3f9e8356540ac0da1bbcb95062865e152982306c58ed7",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T08:16:28",
+    "last_seen": "2025-11-13T10:03:56",
+    "expires_at": "2025-11-14T08:16:28"
+  },
+  "7ec4801349f1ebc399acf2732d35ef1eb46561f47caa136b": {
+    "token": "7ec4801349f1ebc399acf2732d35ef1eb46561f47caa136b",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T10:04:37",
+    "last_seen": "2025-11-13T10:51:10",
+    "expires_at": "2025-11-14T10:04:37"
+  },
+  "120f1a13e87c62f5484d81b1ff819856fece69ccf90522b6": {
+    "token": "120f1a13e87c62f5484d81b1ff819856fece69ccf90522b6",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T10:51:52",
+    "last_seen": "2025-11-13T11:53:24",
+    "expires_at": "2025-11-14T10:51:52"
+  },
+  "7a8ff01abd73c662c0f6985922d582871e8976ad4064f5bd": {
+    "token": "7a8ff01abd73c662c0f6985922d582871e8976ad4064f5bd",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T11:54:32",
+    "last_seen": "2025-11-13T12:59:26",
+    "expires_at": "2025-11-14T11:54:32"
+  },
+  "09046ab89ce026fd7a4800aca0eafa69a0f3d4ec577fb62c": {
+    "token": "09046ab89ce026fd7a4800aca0eafa69a0f3d4ec577fb62c",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T13:00:38",
+    "last_seen": "2025-11-13T13:05:51",
+    "expires_at": "2025-11-14T13:00:38"
+  },
+  "9fe74610e1f684caff93839cd28bd131aa0103b32ac4713e": {
+    "token": "9fe74610e1f684caff93839cd28bd131aa0103b32ac4713e",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T13:14:48",
+    "last_seen": "2025-11-13T13:24:24",
+    "expires_at": "2025-11-14T13:14:48"
+  },
+  "faea41b501c03698d421fa203cfa18754f7dcf696ee48f68": {
+    "token": "faea41b501c03698d421fa203cfa18754f7dcf696ee48f68",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T13:25:45",
+    "last_seen": "2025-11-13T15:11:07",
+    "expires_at": "2025-11-14T13:25:45"
+  },
+  "d55ef10bb1d810b24389453f25a45f615e9245ce3eff3161": {
+    "token": "d55ef10bb1d810b24389453f25a45f615e9245ce3eff3161",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T16:31:16",
+    "last_seen": "2025-11-13T16:38:33",
+    "expires_at": "2025-11-14T16:31:16"
+  },
+  "3ad20d99708f9f43cc94be4680fc05ef04f0185693ab4bad": {
+    "token": "3ad20d99708f9f43cc94be4680fc05ef04f0185693ab4bad",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T16:39:37",
+    "last_seen": "2025-11-13T16:44:46",
+    "expires_at": "2025-11-14T16:39:37"
+  },
+  "4cca11efb99131da3708362360b12b2b5b8202f16866c93f": {
+    "token": "4cca11efb99131da3708362360b12b2b5b8202f16866c93f",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T16:46:00",
+    "last_seen": "2025-11-13T16:51:45",
+    "expires_at": "2025-11-14T16:46:00"
+  },
+  "48fe3379ec8d77bad7461d9fef87814c1f6aff23800035da": {
+    "token": "48fe3379ec8d77bad7461d9fef87814c1f6aff23800035da",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T16:52:49",
+    "last_seen": "2025-11-13T16:56:12",
+    "expires_at": "2025-11-14T16:52:49"
+  },
+  "e49360eb1196854034c96981d83bbe54433be7c250518110": {
+    "token": "e49360eb1196854034c96981d83bbe54433be7c250518110",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T16:56:52",
+    "last_seen": "2025-11-13T16:59:30",
+    "expires_at": "2025-11-14T16:56:52"
+  },
+  "7e3f1962113dc55dc3cfd2a6299dfed1161b50c39c10dd3c": {
+    "token": "7e3f1962113dc55dc3cfd2a6299dfed1161b50c39c10dd3c",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T17:00:22",
+    "last_seen": "2025-11-13T17:25:22",
+    "expires_at": "2025-11-14T17:00:22"
+  },
+  "7a4f64fa6334563dcf5bd4a77c1c535d9d0ee60f1c73fe96": {
+    "token": "7a4f64fa6334563dcf5bd4a77c1c535d9d0ee60f1c73fe96",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T17:26:17",
+    "last_seen": "2025-11-13T17:59:03",
+    "expires_at": "2025-11-14T17:26:17"
+  },
+  "a746947bbf331033cde8fd944cc02cb81f19c74d1bc7f586": {
+    "token": "a746947bbf331033cde8fd944cc02cb81f19c74d1bc7f586",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T17:59:39",
+    "last_seen": "2025-11-13T18:30:09",
+    "expires_at": "2025-11-14T17:59:39"
+  },
+  "6dbac18fa975187677eacfc97df32ac87edea62832b81062": {
+    "token": "6dbac18fa975187677eacfc97df32ac87edea62832b81062",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T18:31:01",
+    "last_seen": "2025-11-13T18:36:59",
+    "expires_at": "2025-11-14T18:31:01"
+  },
+  "4b3366f75889a2d1439689bdaeba465ef782639b5d130104": {
+    "token": "4b3366f75889a2d1439689bdaeba465ef782639b5d130104",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T18:42:27",
+    "last_seen": "2025-11-13T18:51:39",
+    "expires_at": "2025-11-14T18:42:27"
+  },
+  "0446500ad4606e51350fb37219b4251b895c8e1dbd8bdbed": {
+    "token": "0446500ad4606e51350fb37219b4251b895c8e1dbd8bdbed",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T18:52:36",
+    "last_seen": "2025-11-13T18:57:25",
+    "expires_at": "2025-11-14T18:52:36"
+  },
+  "5bf34ccd1ed1247d842112e5248c6b3e3a3b1f445c9da588": {
+    "token": "5bf34ccd1ed1247d842112e5248c6b3e3a3b1f445c9da588",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T18:58:19",
+    "last_seen": "2025-11-13T19:02:45",
+    "expires_at": "2025-11-14T18:58:19"
+  },
+  "4b32328045193673758c5ab7f3b7b3abd23d20bcecdeb0c2": {
+    "token": "4b32328045193673758c5ab7f3b7b3abd23d20bcecdeb0c2",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T19:03:29",
+    "last_seen": "2025-11-13T19:38:46",
+    "expires_at": "2025-11-14T19:03:29"
+  },
+  "e6a823ffee3af89f6e0821010585a602d617caceaa8133db": {
+    "token": "e6a823ffee3af89f6e0821010585a602d617caceaa8133db",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T19:39:33",
+    "last_seen": "2025-11-13T19:52:20",
+    "expires_at": "2025-11-14T19:39:33"
+  },
+  "709cac262db2125adcf520bb3ea56502f12411fff1e93f1a": {
+    "token": "709cac262db2125adcf520bb3ea56502f12411fff1e93f1a",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T19:53:09",
+    "last_seen": "2025-11-13T19:53:44",
+    "expires_at": "2025-11-14T19:53:09"
+  },
+  "021d8468de4aa5b6097801f8a58e0fcd2d47083d648d7e69": {
+    "token": "021d8468de4aa5b6097801f8a58e0fcd2d47083d648d7e69",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T19:54:24",
+    "last_seen": "2025-11-13T20:00:03",
+    "expires_at": "2025-11-14T19:54:24"
+  },
+  "9b303324fe8307fdd459008662f68116d8a081e39026224e": {
+    "token": "9b303324fe8307fdd459008662f68116d8a081e39026224e",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T20:00:27",
+    "last_seen": "2025-11-13T20:03:09",
+    "expires_at": "2025-11-14T20:00:27"
+  },
+  "1448b54c32fa189ff1e4e7b0de8ece46f44ff9a1536f12ec": {
+    "token": "1448b54c32fa189ff1e4e7b0de8ece46f44ff9a1536f12ec",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T20:03:41",
+    "last_seen": "2025-11-13T20:29:04",
+    "expires_at": "2025-11-14T20:03:41"
+  },
+  "74fb4cc1578033fec20f383b6b1bbe437584555482c6f202": {
+    "token": "74fb4cc1578033fec20f383b6b1bbe437584555482c6f202",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T20:29:38",
+    "last_seen": "2025-11-13T20:41:41",
+    "expires_at": "2025-11-14T20:29:38"
+  },
+  "c74be18c3515e7bb8463c18ba78159622c485cd74a44f038": {
+    "token": "c74be18c3515e7bb8463c18ba78159622c485cd74a44f038",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T20:42:26",
+    "last_seen": "2025-11-13T20:49:17",
+    "expires_at": "2025-11-14T20:42:26"
+  },
+  "7dd95ff78c5cd2ca393e4ac09a95f823b8b9296840b10f49": {
+    "token": "7dd95ff78c5cd2ca393e4ac09a95f823b8b9296840b10f49",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T20:49:29",
+    "last_seen": "2025-11-13T21:10:46",
+    "expires_at": "2025-11-14T20:49:29"
+  },
+  "78256f209751a78d78f035b20b619ba3340f667c605d7ce5": {
+    "token": "78256f209751a78d78f035b20b619ba3340f667c605d7ce5",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T21:23:02",
+    "last_seen": "2025-11-13T22:16:56",
+    "expires_at": "2025-11-14T21:23:02"
+  },
+  "1cd48fb79ba8fff1f7c9499a8e852da8b89df20bacb64a8e": {
+    "token": "1cd48fb79ba8fff1f7c9499a8e852da8b89df20bacb64a8e",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T22:22:54",
+    "last_seen": "2025-11-13T22:42:57",
+    "expires_at": "2025-11-14T22:22:54"
+  },
+  "dbf13290a64c236f7e24860cdb5dc8bb1e6956c4f2a50472": {
+    "token": "dbf13290a64c236f7e24860cdb5dc8bb1e6956c4f2a50472",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T22:44:33",
+    "last_seen": "2025-11-13T22:58:20",
+    "expires_at": "2025-11-14T22:44:33"
+  },
+  "0f20c1f4d63eeaabdd0a2a2e0808d19e4a0854e11922fc9c": {
+    "token": "0f20c1f4d63eeaabdd0a2a2e0808d19e4a0854e11922fc9c",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T23:00:38",
+    "last_seen": "2025-11-13T23:13:07",
+    "expires_at": "2025-11-14T23:00:38"
+  },
+  "c948811aaf298bb3f92c94a182bcc55ff99ac773d78e1110": {
+    "token": "c948811aaf298bb3f92c94a182bcc55ff99ac773d78e1110",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T23:13:43",
+    "last_seen": "2025-11-13T23:13:46",
+    "expires_at": "2025-11-14T23:13:43"
+  },
+  "bc16cbd13706ac7235f1c0623d04778be171dc4aae6da390": {
+    "token": "bc16cbd13706ac7235f1c0623d04778be171dc4aae6da390",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T23:14:34",
+    "last_seen": "2025-11-13T23:21:19",
+    "expires_at": "2025-11-14T23:14:34"
+  },
+  "fd1560dc4f5fc806fbcad4fb4d6334124215b190f6f56eda": {
+    "token": "fd1560dc4f5fc806fbcad4fb4d6334124215b190f6f56eda",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T23:21:37",
+    "last_seen": "2025-11-13T23:22:13",
+    "expires_at": "2025-11-14T23:21:37"
+  },
+  "ecb5726fba90c5a629e6a0df60b0c74b190b4334643d1061": {
+    "token": "ecb5726fba90c5a629e6a0df60b0c74b190b4334643d1061",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-13T23:23:02",
+    "last_seen": "2025-11-14T00:10:21",
+    "expires_at": "2025-11-14T23:23:02"
+  },
+  "d5d19d56487856d5ca74f8ee2eee5066d2a0e494990b1ccb": {
+    "token": "d5d19d56487856d5ca74f8ee2eee5066d2a0e494990b1ccb",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-14T00:10:58",
+    "last_seen": "2025-11-14T00:28:17",
+    "expires_at": "2025-11-15T00:10:58"
+  },
+  "1f681dd352648c0346f8b4da4f143719e7fdc2ecaef3dc96": {
+    "token": "1f681dd352648c0346f8b4da4f143719e7fdc2ecaef3dc96",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-14T00:29:04",
+    "last_seen": "2025-11-14T00:38:25",
+    "expires_at": "2025-11-15T00:29:04"
+  },
+  "57773f32083b57dfb3d2583100d539320050dc1c72ceee68": {
+    "token": "57773f32083b57dfb3d2583100d539320050dc1c72ceee68",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-14T00:39:00",
+    "last_seen": "2025-11-14T00:41:35",
+    "expires_at": "2025-11-15T00:39:00"
+  },
+  "3eed0ada183099e33ec4226ba2abd688412e7c8d575bc143": {
+    "token": "3eed0ada183099e33ec4226ba2abd688412e7c8d575bc143",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-14T00:41:53",
+    "last_seen": "2025-11-14T00:44:00",
+    "expires_at": "2025-11-15T00:41:53"
+  },
+  "3f5777bebc84cfe112d6bdb6d5db233c2415b163ffa7f920": {
+    "token": "3f5777bebc84cfe112d6bdb6d5db233c2415b163ffa7f920",
+    "patient_id": "fabrizio marrone",
+    "created_at": "2025-11-14T00:44:34",
+    "last_seen": "2025-11-14T02:42:21",
+    "expires_at": "2025-11-15T00:44:34"
+  }
+}

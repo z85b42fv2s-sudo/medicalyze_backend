@@ -1,0 +1,32 @@
+{
+  "file": "1300A4164621210_PREFARM--1-_2.pdf",
+  "path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\1300A4164621210_PREFARM--1-_2.pdf",
+  "analysis_timestamp": "2025-11-14T00:01:14",
+  "documento": {
+    "tipologia": "prescrizione_medica",
+    "specialita": "allergologia",
+    "data_documento": "2025-02-24"
+  },
+  "paziente": {
+    "nome": "Marrone Fabrizio",
+    "codice_fiscale": "MRRFRZ94E26E435F",
+    "data_nascita": ""
+  },
+  "categoria": "allergologia",
+  "riassunto": "Prescrizione medica per un farmaco antiallergico. Il paziente non è esente da pagamento. La prescrizione include un farmaco per l'uso orale.",
+  "diagnosi_principali": [],
+  "farmaci_prescritti": [
+    "KPA - Ebastina 10mg - 30 unità uso orale"
+  ],
+  "terapie": [],
+  "esami_laboratorio": [],
+  "esami_diagnostica": [],
+  "anamnesi": [],
+  "date_rilevanti": [
+    "2025-02-24 - Data della prescrizione"
+  ],
+  "medico_ente": "Pugliese Maria Costanza",
+  "note_rilevanti": [
+    "Analisi eseguita direttamente con modello Vision."
+  ]
+}

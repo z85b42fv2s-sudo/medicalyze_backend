@@ -1,0 +1,32 @@
+{
+  "file": "1300A4165627827_PREFARM (1).pdf",
+  "path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\1300A4165627827_PREFARM (1).pdf",
+  "analysis_timestamp": "2025-11-13T21:50:34",
+  "documento": {
+    "tipologia": "prescrizione_medica",
+    "specialita": "medicina_generale",
+    "data_documento": "2025-03-10"
+  },
+  "paziente": {
+    "nome": "Marrone Fabrizio",
+    "codice_fiscale": "MRRFRZ94E26E435F",
+    "data_nascita": ""
+  },
+  "categoria": "altro",
+  "riassunto": "La prescrizione medica è stata emessa per Marrone Fabrizio. Contiene la prescrizione di un farmaco specifico per uso orale. La data del documento è il 10 marzo 2025.",
+  "diagnosi_principali": [],
+  "farmaci_prescritti": [
+    "Diclofenac - 50mg - 1 confezione da 30 compresse, uso orale"
+  ],
+  "terapie": [],
+  "esami_laboratorio": [],
+  "esami_diagnostica": [],
+  "anamnesi": [],
+  "date_rilevanti": [
+    "2025-03-10 - Data di prescrizione"
+  ],
+  "medico_ente": "Pugliese Maria Costanza",
+  "note_rilevanti": [
+    "Analisi eseguita direttamente con modello Vision."
+  ]
+}

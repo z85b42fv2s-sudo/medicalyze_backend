@@ -1,0 +1,34 @@
+{
+  "file": "1300A4165627827_EROFARM (1).pdf",
+  "path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\1300A4165627827_EROFARM (1).pdf",
+  "analysis_timestamp": "2025-11-13T21:50:13",
+  "documento": {
+    "tipologia": "altro",
+    "specialita": "altro",
+    "data_documento": "2025-03-10"
+  },
+  "paziente": {
+    "nome": "",
+    "codice_fiscale": "MRRFRZ94E26E435F",
+    "data_nascita": ""
+  },
+  "categoria": "medicina_generale",
+  "riassunto": "Il documento è una ricetta erogata, con codice fiscale dell'assistito MRRFRZ94E26E435F. La data di erogazione è il 10/03/2025. È stato erogato il farmaco VOLTFAST, con dosaggio di 50 mg, in confezione da 30 compresse.",
+  "diagnosi_principali": [],
+  "farmaci_prescritti": [
+    "VOLTFAST - 50 mg - 30 compresse"
+  ],
+  "terapie": [
+    "VOLTFAST - 50 mg"
+  ],
+  "esami_laboratorio": [],
+  "esami_diagnostica": [],
+  "anamnesi": [],
+  "date_rilevanti": [
+    "2025-03-10 - Data di erogazione ricetta"
+  ],
+  "medico_ente": "",
+  "note_rilevanti": [
+    "Analisi eseguita direttamente con modello Vision."
+  ]
+}

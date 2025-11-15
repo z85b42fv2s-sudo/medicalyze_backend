@@ -1,0 +1,459 @@
+{
+  "patient_id": "fabrizio marrone",
+  "nome": "Regione Abruzzo",
+  "codice_fiscale": "MRRFRZ94E26E435F",
+  "data_nascita": "1994-05-26",
+  "email": "fabriziomarrone@hotmail.it",
+  "documenti": [
+    {
+      "file": "1300A4164621210_PREFARM--1-_2.pdf",
+      "analysis_json": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\analysis_results\\fabrizio marrone\\1300A4164621210_PREFARM--1-_2.json",
+      "pdf_path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\allergologia\\1300A4164621210_PREFARM--1-_2.pdf",
+      "stored_filename": "allergologia/1300A4164621210_PREFARM--1-_2.pdf",
+      "data_documento": "2025-02-24",
+      "tipologia": "prescrizione_medica",
+      "specialita": "allergologia",
+      "riassunto": "Prescrizione medica per un farmaco antiallergico. Il paziente non è esente da pagamento. La prescrizione include un farmaco per l'uso orale.",
+      "diagnosi_principali": [],
+      "farmaci_prescritti": [
+        "KPA - Ebastina 10mg - 30 unità uso orale"
+      ],
+      "terapie": [],
+      "esami_laboratorio": [],
+      "esami_diagnostica": [],
+      "esami_principali": [],
+      "anamnesi": [],
+      "note_rilevanti": [
+        "Analisi eseguita direttamente con modello Vision."
+      ]
+    },
+    {
+      "file": "1300A4163233474_PRESPEC--1-_2.pdf",
+      "analysis_json": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\analysis_results\\fabrizio marrone\\1300A4163233474_PRESPEC--1-_2.json",
+      "pdf_path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\allergologia\\1300A4163233474_PRESPEC--1-_2.pdf",
+      "stored_filename": "allergologia/1300A4163233474_PRESPEC--1-_2.pdf",
+      "data_documento": "2025-02-04",
+      "tipologia": "",
+      "specialita": "allergologia",
+      "riassunto": "",
+      "diagnosi_principali": [],
+      "farmaci_prescritti": [],
+      "terapie": [],
+      "esami_laboratorio": [],
+      "esami_diagnostica": [],
+      "esami_principali": [],
+      "anamnesi": [],
+      "note_rilevanti": [
+        "Testo estratto dal PDF tramite OCR abilitato."
+      ]
+    },
+    {
+      "file": "1300A4176078745_PREFARM--1-_2.pdf",
+      "analysis_json": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\analysis_results\\fabrizio marrone\\1300A4176078745_PREFARM--1-_2.json",
+      "pdf_path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\allergologia\\1300A4176078745_PREFARM--1-_2.pdf",
+      "stored_filename": "allergologia/1300A4176078745_PREFARM--1-_2.pdf",
+      "data_documento": "2025-08-21",
+      "tipologia": "prescrizione_medica",
+      "specialita": "allergologia",
+      "riassunto": "Prescrizione medica per un trattamento con Ebastina a scopo terapeutico. La ricetta elettronica è stata emessa il 21 agosto 2025 ed è destinata a un paziente non esente con codice fiscale MRRFRZ94E26E435F.",
+      "diagnosi_principali": [],
+      "farmaci_prescritti": [
+        "KPA - Ebastina 10mg - Uso orale"
+      ],
+      "terapie": [
+        "KPA - Ebastina 10mg - Uso orale"
+      ],
+      "esami_laboratorio": [],
+      "esami_diagnostica": [],
+      "esami_principali": [],
+      "anamnesi": [],
+      "note_rilevanti": [
+        "Analisi eseguita direttamente con modello Vision."
+      ]
+    },
+    {
+      "file": "1300A4165627827_PREFARM--1-_2.pdf",
+      "analysis_json": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\analysis_results\\fabrizio marrone\\1300A4165627827_PREFARM--1-_2.json",
+      "pdf_path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\medicina-generale\\1300A4165627827_PREFARM--1-_2.pdf",
+      "stored_filename": "medicina-generale/1300A4165627827_PREFARM--1-_2.pdf",
+      "data_documento": "2025-03-10",
+      "tipologia": "prescrizione_medica",
+      "specialita": "medicina_generale",
+      "riassunto": "Il documento è una prescrizione medica elettronica per il paziente Marrone Fabrizio. È stato prescritto il farmaco Diclofenac 50mg, con priorità standard. Non sono presenti esenzioni. Il medico prescrittore è Maria Costanza Pugliese.",
+      "diagnosi_principali": [],
+      "farmaci_prescritti": [
+        "Diclofenac - 50mg - 30 unità uso orale"
+      ],
+      "terapie": [
+        "Voltfast - 50mg - 30 compresse"
+      ],
+      "esami_laboratorio": [],
+      "esami_diagnostica": [],
+      "esami_principali": [],
+      "anamnesi": [],
+      "note_rilevanti": [
+        "Analisi eseguita direttamente con modello Vision."
+      ]
+    },
+    {
+      "file": "142250471--1-.pdf",
+      "analysis_json": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\analysis_results\\fabrizio marrone\\142250471--1-.json",
+      "pdf_path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\ematologia\\142250471--1-.pdf",
+      "stored_filename": "ematologia/142250471--1-.pdf",
+      "data_documento": "2025-01-23",
+      "tipologia": "altro",
+      "specialita": "ematologia",
+      "riassunto": "",
+      "diagnosi_principali": [],
+      "farmaci_prescritti": [],
+      "terapie": [],
+      "esami_laboratorio": [],
+      "esami_diagnostica": [],
+      "esami_principali": [],
+      "anamnesi": [],
+      "note_rilevanti": [
+        "Testo estratto dal PDF tramite OCR abilitato."
+      ]
+    },
+    {
+      "file": "142250471--2-.pdf",
+      "analysis_json": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\analysis_results\\fabrizio marrone\\142250471--2-.json",
+      "pdf_path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\allergologia\\142250471--2-.pdf",
+      "stored_filename": "allergologia/142250471--2-.pdf",
+      "data_documento": "2025-01-30",
+      "tipologia": "altro",
+      "specialita": "allergologia",
+      "riassunto": "",
+      "diagnosi_principali": [],
+      "farmaci_prescritti": [],
+      "terapie": [],
+      "esami_laboratorio": [],
+      "esami_diagnostica": [],
+      "esami_principali": [],
+      "anamnesi": [],
+      "note_rilevanti": [
+        "Testo estratto dal PDF tramite OCR abilitato."
+      ]
+    },
+    {
+      "file": "143456515--1-_2.pdf",
+      "analysis_json": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\analysis_results\\fabrizio marrone\\143456515--1-_2.json",
+      "pdf_path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\allergologia\\143456515--1-_2.pdf",
+      "stored_filename": "allergologia/143456515--1-_2.pdf",
+      "data_documento": "2025-02-05",
+      "tipologia": "altro",
+      "specialita": "allergologia",
+      "riassunto": "",
+      "diagnosi_principali": [],
+      "farmaci_prescritti": [],
+      "terapie": [],
+      "esami_laboratorio": [],
+      "esami_diagnostica": [],
+      "esami_principali": [],
+      "anamnesi": [],
+      "note_rilevanti": [
+        "Testo estratto dal PDF tramite OCR abilitato."
+      ]
+    },
+    {
+      "file": "142309804--1-_1.pdf",
+      "analysis_json": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\analysis_results\\fabrizio marrone\\142309804--1-_1.json",
+      "pdf_path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\allergologia\\142309804--1-_1.pdf",
+      "stored_filename": "allergologia/142309804--1-_1.pdf",
+      "data_documento": "2025-01-30",
+      "tipologia": "altro",
+      "specialita": "allergologia",
+      "riassunto": "",
+      "diagnosi_principali": [],
+      "farmaci_prescritti": [],
+      "terapie": [],
+      "esami_laboratorio": [],
+      "esami_diagnostica": [],
+      "esami_principali": [],
+      "anamnesi": [],
+      "note_rilevanti": [
+        "Testo estratto dal PDF tramite OCR abilitato."
+      ]
+    },
+    {
+      "file": "pneumologia_1.pdf",
+      "analysis_json": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\analysis_results\\fabrizio marrone\\pneumologia_1.json",
+      "pdf_path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\pneumologia_1.pdf",
+      "stored_filename": "pneumologia_1.pdf",
+      "data_documento": "2024-08-28",
+      "tipologia": "referto_diagnostica",
+      "specialita": "pneumologia",
+      "riassunto": "Il paziente ha effettuato una spirometria che mostra FEV1 al 72%, FVC all'86% e FEV1/FVC al 65%. La diagnosi è BPCO lieve secondo i criteri GOLD I.",
+      "diagnosi_principali": [
+        "BPCO lieve (GOLD I)"
+      ],
+      "farmaci_prescritti": [],
+      "terapie": [],
+      "esami_laboratorio": [],
+      "esami_diagnostica": [
+        "Spirometria: FEV1 72%, FVC 86%, FEV1/FVC 65%"
+      ],
+      "esami_principali": [],
+      "anamnesi": [],
+      "note_rilevanti": [
+        "Analisi eseguita direttamente con modello Vision."
+      ]
+    },
+    {
+      "file": "oculistica_2.pdf",
+      "analysis_json": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\analysis_results\\fabrizio marrone\\oculistica_2.json",
+      "pdf_path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\oftalmologia\\oculistica_2.pdf",
+      "stored_filename": "oftalmologia/oculistica_2.pdf",
+      "data_documento": "2024-09-12",
+      "tipologia": "referto_diagnostica",
+      "specialita": "oftalmologia",
+      "riassunto": "Il paziente è stato sottoposto a un esame del fundus oculi che ha evidenziato una retina integra e papilla normale. Si riscontra una lieve secchezza oculare. Nessuna evidenza di retinopatia.",
+      "diagnosi_principali": [
+        "Lieve secchezza oculare"
+      ],
+      "farmaci_prescritti": [
+        "Collirio lubrificante - posologia non specificata"
+      ],
+      "terapie": [
+        "Collirio lubrificante"
+      ],
+      "esami_laboratorio": [],
+      "esami_diagnostica": [
+        "Fundus oculi: Retina integra, papilla normale"
+      ],
+      "esami_principali": [],
+      "anamnesi": [],
+      "note_rilevanti": [
+        "Analisi eseguita direttamente con modello Vision."
+      ]
+    }
+  ],
+  "aggregati": {
+    "anamnesi": [],
+    "terapie": [
+      "KPA - Ebastina 10mg - Uso orale",
+      "Voltfast - 50mg - 30 compresse",
+      "Collirio lubrificante"
+    ],
+    "esami_laboratorio": [],
+    "esami_diagnostica": [
+      "Spirometria: FEV1 72%, FVC 86%, FEV1/FVC 65%",
+      "Fundus oculi: Retina integra, papilla normale"
+    ],
+    "per_specialita": {
+      "allergologia": [
+        {
+          "file": "1300A4164621210_PREFARM--1-_2.pdf",
+          "stored_filename": "allergologia/1300A4164621210_PREFARM--1-_2.pdf",
+          "data_documento": "2025-02-24",
+          "tipologia": "prescrizione_medica",
+          "riassunto": "Prescrizione medica per un farmaco antiallergico. Il paziente non è esente da pagamento. La prescrizione include un farmaco per l'uso orale."
+        },
+        {
+          "file": "1300A4163233474_PRESPEC--1-_2.pdf",
+          "stored_filename": "allergologia/1300A4163233474_PRESPEC--1-_2.pdf",
+          "data_documento": "2025-02-04",
+          "tipologia": "",
+          "riassunto": ""
+        },
+        {
+          "file": "1300A4176078745_PREFARM--1-_2.pdf",
+          "stored_filename": "allergologia/1300A4176078745_PREFARM--1-_2.pdf",
+          "data_documento": "2025-08-21",
+          "tipologia": "prescrizione_medica",
+          "riassunto": "Prescrizione medica per un trattamento con Ebastina a scopo terapeutico. La ricetta elettronica è stata emessa il 21 agosto 2025 ed è destinata a un paziente non esente con codice fiscale MRRFRZ94E26E435F."
+        },
+        {
+          "file": "142250471--2-.pdf",
+          "stored_filename": "allergologia/142250471--2-.pdf",
+          "data_documento": "2025-01-30",
+          "tipologia": "altro",
+          "riassunto": ""
+        },
+        {
+          "file": "143456515--1-_2.pdf",
+          "stored_filename": "allergologia/143456515--1-_2.pdf",
+          "data_documento": "2025-02-05",
+          "tipologia": "altro",
+          "riassunto": ""
+        },
+        {
+          "file": "142309804--1-_1.pdf",
+          "stored_filename": "allergologia/142309804--1-_1.pdf",
+          "data_documento": "2025-01-30",
+          "tipologia": "altro",
+          "riassunto": ""
+        }
+      ],
+      "anestesia e rianimazione": [],
+      "angiologia": [],
+      "cardiologia": [],
+      "chirurgia generale": [],
+      "chirurgia vascolare": [],
+      "dermatologia": [],
+      "endocrinologia": [],
+      "ematologia": [
+        {
+          "file": "142250471--1-.pdf",
+          "stored_filename": "ematologia/142250471--1-.pdf",
+          "data_documento": "2025-01-23",
+          "tipologia": "altro",
+          "riassunto": ""
+        }
+      ],
+      "gastroenterologia": [],
+      "geriatria": [],
+      "ginecologia": [],
+      "infettivologia": [],
+      "medicina generale": [],
+      "medicina interna": [],
+      "nefrologia": [],
+      "neurologia": [],
+      "nutrizione clinica": [],
+      "oftalmologia": [
+        {
+          "file": "oculistica_2.pdf",
+          "stored_filename": "oftalmologia/oculistica_2.pdf",
+          "data_documento": "2024-09-12",
+          "tipologia": "referto_diagnostica",
+          "riassunto": "Il paziente è stato sottoposto a un esame del fundus oculi che ha evidenziato una retina integra e papilla normale. Si riscontra una lieve secchezza oculare. Nessuna evidenza di retinopatia."
+        }
+      ],
+      "oncologia": [],
+      "ortopedia": [],
+      "otorinolaringoiatria": [],
+      "pediatria": [],
+      "pneumologia": [
+        {
+          "file": "pneumologia_1.pdf",
+          "stored_filename": "pneumologia_1.pdf",
+          "data_documento": "2024-08-28",
+          "tipologia": "referto_diagnostica",
+          "riassunto": "Il paziente ha effettuato una spirometria che mostra FEV1 al 72%, FVC all'86% e FEV1/FVC al 65%. La diagnosi è BPCO lieve secondo i criteri GOLD I."
+        }
+      ],
+      "psichiatria": [],
+      "radiologia": [],
+      "reumatologia": [],
+      "urologia": [],
+      "altro": [],
+      "medicina_generale": [
+        {
+          "file": "1300A4165627827_PREFARM--1-_2.pdf",
+          "stored_filename": "medicina-generale/1300A4165627827_PREFARM--1-_2.pdf",
+          "data_documento": "2025-03-10",
+          "tipologia": "prescrizione_medica",
+          "riassunto": "Il documento è una prescrizione medica elettronica per il paziente Marrone Fabrizio. È stato prescritto il farmaco Diclofenac 50mg, con priorità standard. Non sono presenti esenzioni. Il medico prescrittore è Maria Costanza Pugliese."
+        }
+      ]
+    }
+  },
+  "documents_by_specialty": {
+    "allergologia": [
+      {
+        "file": "1300A4164621210_PREFARM--1-_2.pdf",
+        "stored_filename": "allergologia/1300A4164621210_PREFARM--1-_2.pdf",
+        "data_documento": "2025-02-24",
+        "tipologia": "prescrizione_medica",
+        "riassunto": "Prescrizione medica per un farmaco antiallergico. Il paziente non è esente da pagamento. La prescrizione include un farmaco per l'uso orale."
+      },
+      {
+        "file": "1300A4163233474_PRESPEC--1-_2.pdf",
+        "stored_filename": "allergologia/1300A4163233474_PRESPEC--1-_2.pdf",
+        "data_documento": "2025-02-04",
+        "tipologia": "",
+        "riassunto": ""
+      },
+      {
+        "file": "1300A4176078745_PREFARM--1-_2.pdf",
+        "stored_filename": "allergologia/1300A4176078745_PREFARM--1-_2.pdf",
+        "data_documento": "2025-08-21",
+        "tipologia": "prescrizione_medica",
+        "riassunto": "Prescrizione medica per un trattamento con Ebastina a scopo terapeutico. La ricetta elettronica è stata emessa il 21 agosto 2025 ed è destinata a un paziente non esente con codice fiscale MRRFRZ94E26E435F."
+      },
+      {
+        "file": "142250471--2-.pdf",
+        "stored_filename": "allergologia/142250471--2-.pdf",
+        "data_documento": "2025-01-30",
+        "tipologia": "altro",
+        "riassunto": ""
+      },
+      {
+        "file": "143456515--1-_2.pdf",
+        "stored_filename": "allergologia/143456515--1-_2.pdf",
+        "data_documento": "2025-02-05",
+        "tipologia": "altro",
+        "riassunto": ""
+      },
+      {
+        "file": "142309804--1-_1.pdf",
+        "stored_filename": "allergologia/142309804--1-_1.pdf",
+        "data_documento": "2025-01-30",
+        "tipologia": "altro",
+        "riassunto": ""
+      }
+    ],
+    "anestesia e rianimazione": [],
+    "angiologia": [],
+    "cardiologia": [],
+    "chirurgia generale": [],
+    "chirurgia vascolare": [],
+    "dermatologia": [],
+    "endocrinologia": [],
+    "ematologia": [
+      {
+        "file": "142250471--1-.pdf",
+        "stored_filename": "ematologia/142250471--1-.pdf",
+        "data_documento": "2025-01-23",
+        "tipologia": "altro",
+        "riassunto": ""
+      }
+    ],
+    "gastroenterologia": [],
+    "geriatria": [],
+    "ginecologia": [],
+    "infettivologia": [],
+    "medicina generale": [],
+    "medicina interna": [],
+    "nefrologia": [],
+    "neurologia": [],
+    "nutrizione clinica": [],
+    "oftalmologia": [
+      {
+        "file": "oculistica_2.pdf",
+        "stored_filename": "oftalmologia/oculistica_2.pdf",
+        "data_documento": "2024-09-12",
+        "tipologia": "referto_diagnostica",
+        "riassunto": "Il paziente è stato sottoposto a un esame del fundus oculi che ha evidenziato una retina integra e papilla normale. Si riscontra una lieve secchezza oculare. Nessuna evidenza di retinopatia."
+      }
+    ],
+    "oncologia": [],
+    "ortopedia": [],
+    "otorinolaringoiatria": [],
+    "pediatria": [],
+    "pneumologia": [
+      {
+        "file": "pneumologia_1.pdf",
+        "stored_filename": "pneumologia_1.pdf",
+        "data_documento": "2024-08-28",
+        "tipologia": "referto_diagnostica",
+        "riassunto": "Il paziente ha effettuato una spirometria che mostra FEV1 al 72%, FVC all'86% e FEV1/FVC al 65%. La diagnosi è BPCO lieve secondo i criteri GOLD I."
+      }
+    ],
+    "psichiatria": [],
+    "radiologia": [],
+    "reumatologia": [],
+    "urologia": [],
+    "altro": [],
+    "medicina_generale": [
+      {
+        "file": "1300A4165627827_PREFARM--1-_2.pdf",
+        "stored_filename": "medicina-generale/1300A4165627827_PREFARM--1-_2.pdf",
+        "data_documento": "2025-03-10",
+        "tipologia": "prescrizione_medica",
+        "riassunto": "Il documento è una prescrizione medica elettronica per il paziente Marrone Fabrizio. È stato prescritto il farmaco Diclofenac 50mg, con priorità standard. Non sono presenti esenzioni. Il medico prescrittore è Maria Costanza Pugliese."
+      }
+    ]
+  },
+  "ultimo_aggiornamento": "2025-11-14T01:12:52"
+}

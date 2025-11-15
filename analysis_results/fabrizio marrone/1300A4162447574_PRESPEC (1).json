@@ -1,0 +1,36 @@
+{
+  "file": "1300A4162447574_PRESPEC (1).pdf",
+  "path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\1300A4162447574_PRESPEC (1).pdf",
+  "analysis_timestamp": "2025-11-13T21:49:57",
+  "documento": {
+    "tipologia": "prescrizione_medica",
+    "specialita": "medicina_generale",
+    "data_documento": "2025-01-23"
+  },
+  "paziente": {
+    "nome": "Marrone Fabrizio",
+    "codice_fiscale": "MRRFRZ94E26E435F",
+    "data_nascita": ""
+  },
+  "categoria": "medicina_generale",
+  "riassunto": "Prescrizione medica elettronica per esami di laboratorio a seguito di astenia. Sono stati prescritti esami del sangue specifici: creatinina, aspartato aminotransferasi (AST) e alanina aminotransferasi (ALT).",
+  "diagnosi_principali": [
+    "Astenia"
+  ],
+  "farmaci_prescritti": [],
+  "terapie": [],
+  "esami_laboratorio": [
+    "Creatinina: --",
+    "Aspartato aminotransferasi (AST): --",
+    "Alanina aminotransferasi (ALT): --"
+  ],
+  "esami_diagnostica": [],
+  "anamnesi": [],
+  "date_rilevanti": [
+    "2025-01-23 - Data della prescrizione"
+  ],
+  "medico_ente": "Pugliese Maria Costanza",
+  "note_rilevanti": [
+    "Analisi eseguita direttamente con modello Vision."
+  ]
+}

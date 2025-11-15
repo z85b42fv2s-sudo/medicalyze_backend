@@ -1,0 +1,32 @@
+{
+  "file": "1300A4164621210_EROFARM (1).pdf",
+  "path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\1300A4164621210_EROFARM (1).pdf",
+  "analysis_timestamp": "2025-11-13T21:50:06",
+  "documento": {
+    "tipologia": "prescrizione_medica",
+    "specialita": "altro",
+    "data_documento": "2025-02-25"
+  },
+  "paziente": {
+    "nome": "",
+    "codice_fiscale": "MRRFRZ94E26E435F",
+    "data_nascita": ""
+  },
+  "categoria": "altro",
+  "riassunto": "Prescrizione medica per un farmaco antistaminico a un paziente con un codice fiscale specificato. Data di erogazione della ricetta e codice del prodotto erogato sono inclusi.",
+  "diagnosi_principali": [],
+  "farmaci_prescritti": [
+    "KESTINE 10MG - 1 confezione"
+  ],
+  "terapie": [],
+  "esami_laboratorio": [],
+  "esami_diagnostica": [],
+  "anamnesi": [],
+  "date_rilevanti": [
+    "2025-02-25 - Data di erogazione della ricetta"
+  ],
+  "medico_ente": "Identificativo erogatore 130-202-00200",
+  "note_rilevanti": [
+    "Analisi eseguita direttamente con modello Vision."
+  ]
+}

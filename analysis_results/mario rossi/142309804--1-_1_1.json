@@ -1,0 +1,46 @@
+{
+  "file": "142309804--1-_1_1.pdf",
+  "path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\mario rossi\\documents\\142309804--1-_1_1.pdf",
+  "analysis_timestamp": "2025-11-14T23:05:28",
+  "documento": {
+    "tipologia": "referto_laboratorio",
+    "specialita": "allergologia",
+    "data_documento": "2025-01-31"
+  },
+  "paziente": {
+    "nome": "MARRONE Fabrizio",
+    "codice_fiscale": "",
+    "data_nascita": "1994-05-26"
+  },
+  "categoria": "allergologia",
+  "riassunto": "Il referto di laboratorio presenta risultati di test allergologici per vari allergeni alimentari. Il paziente presenta valori elevati di allergeni come il pomodoro, la pesca, la nocciola, e le arachidi, evidenziando una sensibilizzazione a questi alimenti.",
+  "diagnosi_principali": [
+    "Sensibilizzazione ad allergeni alimentari"
+  ],
+  "farmaci_prescritti": [],
+  "terapie": [],
+  "esami_laboratorio": [
+    "P4- anisakis: 0,15 kUA/l - (0,00 - 0,10)",
+    "F1- Albume: 0,28 kUA/l - (0,00 - 0,10)",
+    "F2- Latte di mucca: 0,25 kUA/l - (0,00 - 0,10)",
+    "F3- Pesce (merluzzo): 0,15 kUA/l - (0,00 - 0,10)",
+    "F4- grano: 5,98 kUA/l - (0,00 - 0,10)",
+    "F13- Arachide: 18,60 kUA/l - (0,00 - 0,10)",
+    "F17- Nocciola: 11,80 kUA/l - (0,00 - 0,10)",
+    "F24- Gambero: 0,17 kUA/l - (0,00 - 0,10)",
+    "F25- Pomodoro: 24,20 kUA/l - (0,00 - 0,10)",
+    "F75- Tuorlo: 0,30 kUA/l - (0,00 - 0,10)",
+    "F79- Glutine: 2,47 kUA/l - (0,00 - 0,10)",
+    "F95- Pesca: 76,60 kUA/l - (0,00 - 0,10)"
+  ],
+  "esami_diagnostica": [],
+  "anamnesi": [],
+  "date_rilevanti": [
+    "2025-01-30 - Data richiesta esame",
+    "2025-01-31 - Data di stampa referto"
+  ],
+  "medico_ente": "Dr. Tomei Giammarco",
+  "note_rilevanti": [
+    "Analisi eseguita direttamente con modello Vision."
+  ]
+}

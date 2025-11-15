@@ -1,0 +1,17 @@
+[
+  {
+    "ts": "2025-11-13T19:01:51",
+    "question": "sono state svolte analisi del sangue?",
+    "answer": "[Blocco 1/1]\nNo. Nei documenti forniti non risultano esami di laboratorio (campo “esami_laboratorio” vuoto).\n\nTabella riepilogativa:\n- Data: 2025-01-23 | Categoria: nefrologia | File: 1300A4162447574_PRESPEC (1).pdf | Esami di laboratorio: nessuno registrato\n- Data: 2025-02-04 | Categoria: allergologia | File: 1300A4163233474_PRESPEC (1).pdf | Esami di laboratorio: nessuno registrato"
+  },
+  {
+    "ts": "2025-11-13T19:11:19",
+    "question": "riassumi il contenuto di tutti i file",
+    "answer": "[Blocco 1/1]\nSintesi: sono presenti 2 documenti “altro” senza contenuti clinici specifici compilati (nessuna diagnosi, terapie, farmaci, esami). Entrambi riguardano il paziente Marrone Fabrizio (CF: MRRFRZ94E26E435F). Note presenti: “Testo estratto dal PDF tramite OCR abilitato.”\n\nTabella riepilogativa\n- Colonne: File | Data documento | Categoria/Specialità | Tipologia | Diagnosi | Farmaci | Terapie | Esami lab | Esami diagnostica | Anamnesi | Medico/ente | Note\n\n1) File: 1300A4162447574_PRESPEC (1).pdf | Data: 2025-01-23 | Categoria/Specialità: nefrologia | Tipologia: altro | Diagnosi: non riportate | Farmaci: non riportati | Terapie: non riportate | Esami lab: non riportati | Esami diagnostica: non riportati | Anamnesi: non riportata | Medico/ente: non riportato | Note: Testo estratto dal PDF tramite OCR abilitato.\n\n2) File: 1300A4163233474_PRESPEC (1).pdf | Data: 2025-02-04 | Categoria/Specialità: allergologia | Tipologia: altro | Diagnosi: non riportate | Farmaci: non riportati | Terapie: non riportate | Esami lab: non riportati | Esami diagnostica: non riportati | Anamnesi: non riportata | Medico/ente: non riportato | Note: Testo estratto dal PDF tramite OCR abilitato."
+  },
+  {
+    "ts": "2025-11-14T01:16:33",
+    "question": "quali problematihce ha il paziente?",
+    "answer": "[Blocco 1/1]\nIn base ai documenti disponibili, le problematiche documentate per Marrone Fabrizio sono:\n- Allergia alimentare, con sensibilizzazione IgE a più allergeni (pesca, pomodoro, arachide, nocciola, gr"
+  }
+]

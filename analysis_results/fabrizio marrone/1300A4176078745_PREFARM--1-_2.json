@@ -1,0 +1,34 @@
+{
+  "file": "1300A4176078745_PREFARM--1-_2.pdf",
+  "path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\1300A4176078745_PREFARM--1-_2.pdf",
+  "analysis_timestamp": "2025-11-14T00:01:53",
+  "documento": {
+    "tipologia": "prescrizione_medica",
+    "specialita": "allergologia",
+    "data_documento": "2025-08-21"
+  },
+  "paziente": {
+    "nome": "Marrone Fabrizio",
+    "codice_fiscale": "MRRFRZ94E26E435F",
+    "data_nascita": ""
+  },
+  "categoria": "allergologia",
+  "riassunto": "Prescrizione medica per un trattamento con Ebastina a scopo terapeutico. La ricetta elettronica è stata emessa il 21 agosto 2025 ed è destinata a un paziente non esente con codice fiscale MRRFRZ94E26E435F.",
+  "diagnosi_principali": [],
+  "farmaci_prescritti": [
+    "KPA - Ebastina 10mg - Uso orale"
+  ],
+  "terapie": [
+    "KPA - Ebastina 10mg - Uso orale"
+  ],
+  "esami_laboratorio": [],
+  "esami_diagnostica": [],
+  "anamnesi": [],
+  "date_rilevanti": [
+    "2025-08-21 - Emissione prescrizione"
+  ],
+  "medico_ente": "Pugliese Maria Costanza",
+  "note_rilevanti": [
+    "Analisi eseguita direttamente con modello Vision."
+  ]
+}

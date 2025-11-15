@@ -1,0 +1,46 @@
+{
+  "file": "142309804 (1).pdf",
+  "path": "C:\\Users\\Utente\\Documents\\analis cartelle\\medical_ai_backend\\medical_ai_backend\\downloaded_pdfs\\patients\\fabrizio marrone\\documents\\142309804 (1).pdf",
+  "analysis_timestamp": "2025-11-13T21:52:02",
+  "documento": {
+    "tipologia": "referto_laboratorio",
+    "specialita": "allergologia",
+    "data_documento": "2025-01-31"
+  },
+  "paziente": {
+    "nome": "Fabrizio Marrone",
+    "codice_fiscale": "",
+    "data_nascita": "1994-05-26"
+  },
+  "categoria": "allergologia",
+  "riassunto": "Il paziente Fabrizio Marrone è stato sottoposto a un test di allergologia che ha rivelato sensibilità a vari allergeni. I risultati indicano reazioni allergiche significative a pomodoro, pesca, arachidi, nocciole, grano e altri. Il test è stato validato presso il laboratorio della sede di Lanciano.",
+  "diagnosi_principali": [
+    "Sensibilità agli allergeni: pomodoro, pesca, arachidi, nocciole, grano"
+  ],
+  "farmaci_prescritti": [],
+  "terapie": [],
+  "esami_laboratorio": [
+    "P4- anisakis: 0,15 kUA/l (0,00 - 0,10)",
+    "F1- Albume: 0,28 kUA/l (0,00 - 0,10)",
+    "F2- Latte di mucca: 0,25 kUA/l (0,00 - 0,10)",
+    "F3- Pesce (merluzzo): 0,15 kUA/l (0,00 - 0,10)",
+    "F4- grano: 5,98 kUA/l (0,00 - 0,10)",
+    "F13- Arachide: 18,60 kUA/l (0,00 - 0,10)",
+    "F17- Nocciola: 11,80 kUA/l (0,00 - 0,10)",
+    "F24- Gambero: 0,17 kUA/l (0,00 - 0,10)",
+    "F25- Pomodoro: 24,20 kUA/l (0,00 - 0,10)",
+    "F75- Tuorlo: 0,30 kUA/l (0,00 - 0,10)",
+    "F79- Glutine: 2,47 kUA/l (0,00 - 0,10)",
+    "F95- Pesca: 76,60 kUA/l (0,00 - 0,10)"
+  ],
+  "esami_diagnostica": [],
+  "anamnesi": [],
+  "date_rilevanti": [
+    "2025-01-30 - Data Richiesta",
+    "2025-01-31 - Data di Stampa"
+  ],
+  "medico_ente": "Dr. Tomei Giammarco",
+  "note_rilevanti": [
+    "Analisi eseguita direttamente con modello Vision."
+  ]
+}
